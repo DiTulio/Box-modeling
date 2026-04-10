@@ -1,0 +1,19 @@
+*{
+    margin: 0
+}
+div{
+    border: solid 1px black;
+    display: inline-block;
+
+    font-size: 32px;
+    font-family: Arial;
+
+    height: 140px;
+    width: 140px;
+    overflow: auto;
+    margin: 20px 30px;
+    padding: 30px;
+    border-top: dashed 5px blue;
+    border-radius: 50%;
+    border-top-left-radius: 50%;
+}
